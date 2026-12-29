@@ -1,4 +1,4 @@
-![Mohamed Zidan - Senior Software Developer](./zidan-banner-v2.png)
+![Mohamed Zidan - Senior Software Developer](https://raw.githubusercontent.com/esmart-mzidan/esmart-mzidan/refs/heads/main/m.zidan.card.png)
 
 👋 Hello! My Name is Mohamed Zidan 👋
 
